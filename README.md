@@ -17,9 +17,9 @@ I'm a software developer with a strong game-dev streak. Day to day that means wr
 
 ### 🕹️ Shipped games
 
-- 🐦 [**Last Bird Sliding**](https://itsinb5.itch.io/last-bird-sliding) — a game jam creation
-- 🐾 [**Creatures**](https://itsinb5.itch.io/creatures) — a 2D creature game
-- 🎯 [**BlastOp**](https://arielzanzuri.itch.io/blaststop) — collaborative jam project
+- 🐧 [**Last Bird Sliding**](https://itsinb5.itch.io/last-bird-sliding) — a game jam creation
+- 👾 [**Creatures**](https://itsinb5.itch.io/creatures) — a 2D creature game
+- 🎯 [**BLASTOP**](https://arielzanzuri.itch.io/blaststop) — collaborative jam project
 - 🧪 More tinkering over on [itch.io](https://itsinb5.itch.io/)
 
 ### 🛠️ Toolbox
